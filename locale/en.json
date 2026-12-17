@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cloud drive bridge (115 / Tianyi)",
+    "description": "Bring 115 and Tianyi Cloud Drive into the chat: list, read, search, upload and write back files, then polish, translate or summarize documents. Credentials are placeholders; configure your own bridge service.",
+    "detail": "docs/DETAIL.md"
+  }
+}

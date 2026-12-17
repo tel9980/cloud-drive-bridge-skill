@@ -1,0 +1,17 @@
+# 真实凭证，绝不进 git
+config.json
+
+# 现场安装的 Python 依赖（体积大，由 scripts/install_deps.sh 生成）
+scripts/vendor/
+vendor/
+
+# 缓存
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 编辑器 / 系统
+.DS_Store
+*.swp

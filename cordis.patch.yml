@@ -1,0 +1,11 @@
+- insert:
+    - id: cloud-drive-bridge
+      name: '@local/cloud-drive-bridge'
+      config: {}
+# 让本仓库自带的 SKILL.md 被 skill-filesystem 发现。
+# 用相对路径占位；安装后请把 skills 段改成克隆后的实际绝对路径
+# （例：~/.dsh/skills/cloud-drive-bridge/skills）。
+- id: skill-filesystem
+  config:
+    customSkillDirs:
+      - ./skills
